@@ -1,0 +1,26 @@
+variable,standard_LLM_A,fine_tuned_LLM_B,RAG_SCL_C,notes
+section_id,1,2,3,
+n_students,71,72,71,
+pre_mean,59.1,57.2,58.3,percent scale
+pre_sd,8.7,10.3,10.2,
+post_mean,66.9,69.0,76.2,
+post_sd,11.7,12.1,12.6,
+gain_mean,7.8,11.8,17.9,post - pre
+gain_sd,6.9,6.6,6.6,
+adj_diff_vs_A,0,4.07,10.13,ANCOVA-adjusted contrast vs A
+cohen_d_adj_vs_A,,0.34,0.83,adjusted contrast / pooled post SD
+turns_per_scenario,9.2,10.3,13.4,server logs
+hint_uptake_pct,20.1,27.7,44.1,
+reflection_words,29.3,42.4,58.4,
+sus_score,67.8,72.9,84.4,survey
+usefulness,4.6,5.1,5.9,1-7
+trust,4.1,4.8,5.8,1-7
+audited_turns,600,600,600,
+abstentions_n,0,0,24,
+answered_turns_n,600,600,576,
+unsupported_turns_n,108,78,30,
+unsupported_turns_pct,18.0,13.0,5.0,denominator = all audited turns
+automated_pass_rate,82.0,87.0,94.8,denominator = answered turns
+unsupported_claims_n,128,87,32,
+total_claims_n,1355,1375,1385,
+unsupported_claims_pct,9.4,6.3,2.3,

@@ -1,0 +1,6 @@
+form,record_id,order,percentage,whole_mark_total,whole_mark_consistent,note
+A,P01,B-first,57.9,,FALSE,57.9% of 32 = 18.528 marks; not a whole-mark total (record cited in Section 3.4)
+A,P02..P46,,,,,FILL FROM ARCHIVED PILOT WORKBOOK: 45 remaining Form A percentages
+B,P01..P46,,,,,FILL FROM ARCHIVED PILOT WORKBOOK: 46 Form B percentages
+A,(reference),,56.25,18,TRUE,18/32 = 56.25% (one of two whole-mark-consistent values)
+A,(reference),,59.375,19,TRUE,19/32 = 59.375% (second whole-mark-consistent value)

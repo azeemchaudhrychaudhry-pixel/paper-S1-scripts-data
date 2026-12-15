@@ -1,0 +1,14 @@
+section,flagged_auto,passed_auto,total_sampled
+A: Standard LLM,108,64,172
+B: Fine-tuned LLM,78,60,138
+C: RAG-SCL,30,60,90
+Total,216,184,400
+
+POOLED_METRICS,value
+inter_assessor_exact_agreement_pct,93.3
+inter_assessor_kappa,0.86
+automated_vs_adjudicated_kappa,0.89
+sensitivity,0.99
+specificity,0.9
+accuracy,0.95
+disagreements_adjudicated,27

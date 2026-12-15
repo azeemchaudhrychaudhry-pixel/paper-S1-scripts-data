@@ -1,0 +1,7 @@
+source_type,in_retrieval,in_finetuning,in_assessment,chunk_overlap_verified
+Lecture slides and notes,1,1,0,0
+MOOC transcripts,1,1,0,0
+Laboratory manuals,1,1,0,0
+Syllabus,1,0,0,0
+Past examinations,1,0,1,0
+Anonymised forum Q&A,1,1,0,0

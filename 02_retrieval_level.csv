@@ -1,0 +1,8 @@
+retrieval_id,retrieval_label,recall5,mrr,bertscore_f1,cited_correctness_pct
+1,Dense retrieval only,0.81,0.68,0.84,71
+2,BM25 only,0.74,0.63,0.83,68
+3,"Hybrid fusion, no reranking",0.85,0.71,0.86,83
+4,Hybrid + rerank (proposed),0.89,0.76,0.88,92
+5,"Hybrid + rerank, without entailment filter",0.89,0.76,0.89,78
+6,Fine-tuned LLM (no retrieval),,,0.85,
+7,Standard LLM (no retrieval),,,0.82,
